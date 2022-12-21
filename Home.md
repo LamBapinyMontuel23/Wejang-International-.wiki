@@ -17,4 +17,12 @@ Establishment ran itself as Joseph Dr. Mainytuil was required for by the South s
 Education
 
 Doctorate 
-PHD, women and General. East Africa, Nairobi Kenya. Doctors and Nairobi International University along with Various health Recognised dvisions sector.
+PHD, women and General. East Africa, Nairobi Kenya. Doctors and Nairobi International University along with Various health Recognised dvisions 
+
+Qouted 
+
+" a watchful wanna be," 
+Certain a joking related qoutes." My uncle will let me hold the operation room, and it's been quite 7 years I love him."
+Favorite as they know him"
+
+Credits as to the founder and well diverse organisation a governor. Most probably G quite as the Community with holds health as close as to the instincts or freedom believes as who. By Who
