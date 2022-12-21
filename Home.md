@@ -17,6 +17,4 @@ Establishment ran itself as Joseph Dr. Mainytuil was required for by the South s
 Education
 
 Doctorate 
-PHD, women and General.
-
-![image](https://user-images.githubusercontent.com/117931017/208804073-f99349fc-7226-42c4-bc5a-67d4f2e38b7c.png)
+PHD, women and General. East Africa, Nairobi Kenya. Doctors and Nairobi International University along with Various health Recognised dvisions sector.
