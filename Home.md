@@ -8,6 +8,8 @@ Website https://www.wejang.com/Wourkoangcommunity.
 
 World care units. Health entrance.
 
-Established 1990 
+Established 1990-Present.
 
 By Maintyuil Joseph Dr. Maintyuil Wejang Wour Koang. 
+Establishment ran itself as Joseph Dr. Mainytuil was required for by the South sudanese as community. 
+2005 elected Governor. Further reading on Wwww.wiki.com/JoseDRWourkoang. /lam-bapiny.business.site 
